@@ -26,12 +26,14 @@ The project also includes automated testing using Jest and Supertest.
 
 📦 Sequelize Migrations & Seeders for database setup
 
-🛠️ Tech Stack
-Technology	Use
-Node.js	JavaScript runtime
-Express.js	Web framework
-PostgreSQL	Relational database
-Sequelize	ORM for PostgreSQL
-JWT	Authentication & authorization
-Bcrypt	Password hashing
-Jest + Supertest	Automated testing
+| Technology              | Use                            |
+| ----------------------- | ------------------------------ |
+| **Node.js**             | JavaScript runtime             |
+| **Express.js**          | Web framework                  |
+| **PostgreSQL**          | Relational database            |
+| **Sequelize**           | ORM for PostgreSQL             |
+| **JWT**                 | Authentication & authorization |
+| **Bcrypt**              | Password hashing               |
+| **Jest + Supertest**    | Automated testing              |
+| **Multer + Cloudinary** | File uploads (optional)        |
+
