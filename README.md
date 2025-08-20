@@ -35,5 +35,4 @@ The project also includes automated testing using Jest and Supertest.
 | **JWT**                 | Authentication & authorization |
 | **Bcrypt**              | Password hashing               |
 | **Jest + Supertest**    | Automated testing              |
-| **Multer + Cloudinary** | File uploads (optional)        |
 
